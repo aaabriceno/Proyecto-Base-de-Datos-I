@@ -1,0 +1,21 @@
+{
+  "name": "farmacia1/proyecto",
+  "description": "Proyecto de farmacia con pruebas unitarias",
+  "type": "project",
+  "require-dev": {
+    "phpunit/phpunit": "^12.5",
+    "mockery/mockery": "1.6.12"
+  },
+  "autoload": {
+    "psr-4": {
+      "Farmacia\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Farmacia\\Tests\\": "tests/"
+    }
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
